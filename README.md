@@ -1,1 +1,1 @@
-# workshops-session
+# Git & GitHub for Beginners — Your Foundation in the AI Era
