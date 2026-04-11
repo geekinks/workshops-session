@@ -2,3 +2,5 @@
 ## Attendees:
 - MohammedAH10
 - Maabson
+- real-mbz
+- Rasheed
