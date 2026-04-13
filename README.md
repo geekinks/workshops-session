@@ -1,4 +1,4 @@
-# Git & GitHub for Beginners — Your Foundation in the AI Era
+# GitHub Copilot Dev Days (Git & GitHub for Beginners — Your Foundation in the AI Era)
 ## Attendees:
 MohammedAH10
 Asmasad
