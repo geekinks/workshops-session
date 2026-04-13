@@ -8,5 +8,5 @@ Asmasad
 - Maabson
 - real-mbz
 - Rasheed
-Asmasad
-Ukasha M. I. Kirfi
+- Asmasad
+- Ukasha M. I. Kirfi
